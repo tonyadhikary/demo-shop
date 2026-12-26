@@ -7,7 +7,7 @@ from app.metrics import add_metrics
 PRODUCTS = [
     {"id": 1, "name": "Notebook", "price": 120},
     {"id": 2, "name": "Desk lamp", "price": 850},
-    {"id": 3, "name": "Water bottle", "price": 400},
+
 ]
 
 
