@@ -8,7 +8,7 @@ from fastapi.responses import PlainTextResponse
 
 from app.metrics import IGNORED
 
-FAULT = "none"  # or "errors", "slow", "page", "hangs"
+FAULT = "page"  # or "errors", "slow", "page", "hangs"
 SECONDS = 0.8
 FOREVER = 3600
 
