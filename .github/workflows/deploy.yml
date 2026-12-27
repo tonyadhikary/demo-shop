@@ -18,4 +18,4 @@ concurrency:
 
 jobs:
   service:
-    uses: tonyadhikary/launchpad/.github/workflows/service.yml@v0.1.1
+    uses: tonyadhikary/launchpad/.github/workflows/service.yml@227574bde32b0a0affad1c95d98e0bd219fc3037 # v0.2.0
