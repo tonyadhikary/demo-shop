@@ -26,6 +26,16 @@ def test_slow(in_kubernetes, monkeypatch):
     assert all(r.status_code == 200 and r.elapsed.total_seconds() >= 0.05 for r in results)
 
 
+def test_page(in_kubernetes, monkeypatch):
+    assert all(r.status_code == 500 for r in answers("page", monkeypatch))
+    assert all(r.status_code == 200 for r in answers("page", monkeypatch, "/"))
+
+
+def test_hangs(in_kubernetes, monkeypatch):
+    monkeypatch.setattr(fault, "FOREVER", 0.05)
+    assert all(r.elapsed.total_seconds() >= 0.05 for r in answers("hangs", monkeypatch))
+
+
 def test_none(in_kubernetes, monkeypatch):
     assert all(r.status_code == 200 for r in answers("none", monkeypatch))
 
