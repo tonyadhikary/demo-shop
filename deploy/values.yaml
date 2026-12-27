@@ -3,3 +3,8 @@ name: demo-shop
 image:
   repository: ghcr.io/tonyadhikary/demo-shop
   tag: a5cc4457ee28b90f296267d6f7fdfe7a35b2f4e3 # written by the release workflow
+resources:
+  requests:
+    memory: 900Gi
+  limits:
+    memory: 900Gi
