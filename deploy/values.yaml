@@ -2,4 +2,4 @@
 name: demo-shop
 image:
   repository: ghcr.io/tonyadhikary/demo-shop
-  tag: ceb6fd8bef2e94d2c36f5a288b1e3384cfff4a01 # written by the release workflow
+  tag: ae1736cc996583ba8d50315e9ec50f0a348202ae # written by the release workflow
