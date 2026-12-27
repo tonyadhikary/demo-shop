@@ -2,6 +2,7 @@ import os
 
 from fastapi import FastAPI
 
+from app.fault import add_fault
 from app.metrics import add_metrics
 
 PRODUCTS = [
@@ -14,6 +15,7 @@ PRODUCTS = [
 def create_app() -> FastAPI:
     version = os.environ.get("APP_VERSION", "dev")
     app = FastAPI(title="Demo shop", version=version)
+    add_fault(app)  # first, so that the metrics count its effects
     add_metrics(app, version)
 
     @app.get("/")
