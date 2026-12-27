@@ -8,7 +8,7 @@ from fastapi.responses import PlainTextResponse
 
 from app.metrics import IGNORED
 
-FAULT = "slow"  # or "errors", or "slow"
+FAULT = "none"  # or "errors", or "slow"
 SECONDS = 0.8
 
 
